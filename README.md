@@ -61,4 +61,23 @@
 
 请求自上而下穿过各层，返回值再自下而上封装。跨域、登录态校验等横切逻辑放在拦截器 / 中间件中统一处理，避免在每个接口里重复编写。
 
+## 界面截图
+
+[![心晴校园登录](https://raw.githubusercontent.com/shiyecoder/project-showcase/0dbcb41bb17bc542fb0e97e9f6f925c9360f5565/assets/project-details/a-128/01.jpg)](https://raw.githubusercontent.com/shiyecoder/project-showcase/0dbcb41bb17bc542fb0e97e9f6f925c9360f5565/assets/project-details/a-128/01.jpg)
+[![心晴校园注册](https://raw.githubusercontent.com/shiyecoder/project-showcase/0dbcb41bb17bc542fb0e97e9f6f925c9360f5565/assets/project-details/a-128/02.jpg)](https://raw.githubusercontent.com/shiyecoder/project-showcase/0dbcb41bb17bc542fb0e97e9f6f925c9360f5565/assets/project-details/a-128/02.jpg)
+
+[![管理端工作台](https://raw.githubusercontent.com/shiyecoder/project-showcase/0dbcb41bb17bc542fb0e97e9f6f925c9360f5565/assets/project-details/a-128/03.jpg)](https://raw.githubusercontent.com/shiyecoder/project-showcase/0dbcb41bb17bc542fb0e97e9f6f925c9360f5565/assets/project-details/a-128/03.jpg)
+[![角色与用户管理](https://raw.githubusercontent.com/shiyecoder/project-showcase/0dbcb41bb17bc542fb0e97e9f6f925c9360f5565/assets/project-details/a-128/04.jpg)](https://raw.githubusercontent.com/shiyecoder/project-showcase/0dbcb41bb17bc542fb0e97e9f6f925c9360f5565/assets/project-details/a-128/04.jpg)
+
+[![咨询师管理](https://raw.githubusercontent.com/shiyecoder/project-showcase/0dbcb41bb17bc542fb0e97e9f6f925c9360f5565/assets/project-details/a-128/05.jpg)](https://raw.githubusercontent.com/shiyecoder/project-showcase/0dbcb41bb17bc542fb0e97e9f6f925c9360f5565/assets/project-details/a-128/05.jpg)
+[![量表管理](https://raw.githubusercontent.com/shiyecoder/project-showcase/0dbcb41bb17bc542fb0e97e9f6f925c9360f5565/assets/project-details/a-128/06.jpg)](https://raw.githubusercontent.com/shiyecoder/project-showcase/0dbcb41bb17bc542fb0e97e9f6f925c9360f5565/assets/project-details/a-128/06.jpg)
+
+[![测评记录管理](https://raw.githubusercontent.com/shiyecoder/project-showcase/0dbcb41bb17bc542fb0e97e9f6f925c9360f5565/assets/project-details/a-128/07.jpg)](https://raw.githubusercontent.com/shiyecoder/project-showcase/0dbcb41bb17bc542fb0e97e9f6f925c9360f5565/assets/project-details/a-128/07.jpg)
+[![咨询预约管理](https://raw.githubusercontent.com/shiyecoder/project-showcase/0dbcb41bb17bc542fb0e97e9f6f925c9360f5565/assets/project-details/a-128/08.jpg)](https://raw.githubusercontent.com/shiyecoder/project-showcase/0dbcb41bb17bc542fb0e97e9f6f925c9360f5565/assets/project-details/a-128/08.jpg)
+
+[![咨询排班](https://raw.githubusercontent.com/shiyecoder/project-showcase/0dbcb41bb17bc542fb0e97e9f6f925c9360f5565/assets/project-details/a-128/09.jpg)](https://raw.githubusercontent.com/shiyecoder/project-showcase/0dbcb41bb17bc542fb0e97e9f6f925c9360f5565/assets/project-details/a-128/09.jpg)
+[![资讯管理](https://raw.githubusercontent.com/shiyecoder/project-showcase/0dbcb41bb17bc542fb0e97e9f6f925c9360f5565/assets/project-details/a-128/10.jpg)](https://raw.githubusercontent.com/shiyecoder/project-showcase/0dbcb41bb17bc542fb0e97e9f6f925c9360f5565/assets/project-details/a-128/10.jpg)
+
+图片来自本地运行截图（演示数据）。
+
 [返回项目总目录](https://github.com/shiyecoder/project-showcase)
